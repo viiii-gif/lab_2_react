@@ -1,0 +1,145 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f3f4f6;
+  color: #1f2937;
+  line-height: 1.6;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+header {
+  background: linear-gradient(135deg, #1e3a8a, #3b82f6);
+  color: white;
+  text-align: center;
+  padding: 40px 20px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+header p {
+  color: #bfdbfe;
+  font-size: 16px;
+}
+
+main {
+  max-width: 950px;
+  margin: 30px auto;
+  background-color: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 10px 15px rgba(0, 0, 0, 0.05);
+  transition: background-color 0.3s;
+}
+
+h2 {
+  color: #1d4ed8;
+  border-bottom: 2px solid #e5e7eb;
+  padding-bottom: 5px;
+  margin-bottom: 15px;
+  margin-top: 10px;
+}
+
+h3 {
+  color: #374151;
+  margin-top: 15px;
+}
+
+table {
+  border-collapse: collapse;
+  margin-top: 20px;
+  border: none;
+}
+
+td {
+  padding: 15px;
+  border: none; 
+}
+
+ul {
+  padding-left: 20px;
+  margin-top: 10px;
+  color: #4b5563;
+}
+
+li {
+  margin-bottom: 5px;
+}
+
+footer {
+  text-align: center;
+  margin-top: 40px;
+  padding: 20px;
+  color: #6b7280;
+  font-size: 14px;
+}
+
+
+
+body.dark-mode {
+    background-color: #0f172a !important;
+    color: #e2e8f0 !important;
+}
+
+
+body.dark-mode main {
+    background-color: transparent !important;
+    box-shadow: none !important;
+}
+
+
+body.dark-mode section {
+    background-color: #1e293b !important;
+    border-color: #334155 !important;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3) !important;
+    border-radius: 12px;
+    padding: 20px;
+}
+
+
+body.dark-mode h1, 
+body.dark-mode h2, 
+body.dark-mode h3, 
+body.dark-mode h4 {
+    color: #38bdf8 !important;
+    border-bottom-color: #334155 !important;
+}
+
+
+body.dark-mode p,
+body.dark-mode li,
+body.dark-mode span,
+body.dark-mode td {
+    color: #cbd5e1 !important;
+}
+
+
+body.dark-mode #reviews-container div {
+    background-color: #334155 !important;
+    border-color: #475569 !important;
+}
+
+
+body.dark-mode #modal-overlay > div {
+    background-color: #1e293b !important;
+    color: #e2e8f0 !important;
+}
+
+body.dark-mode #modal-overlay input,
+body.dark-mode #modal-overlay textarea {
+    background-color: #0f172a !important;
+    color: #e2e8f0 !important;
+    border-color: #475569 !important;
+}
+
+body.dark-mode #close-modal {
+    color: #cbd5e1 !important;
+}
